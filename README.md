@@ -10,73 +10,37 @@
 <a href="https://felixcraft.sorinpad.org"><img src="https://img.shields.io/badge/%E2%9B%8F%EF%B8%8F_FelixCraft-CDB4F6?style=for-the-badge&labelColor=A98BE0" /></a>
 <img src="https://komarev.com/ghpvc/?username=Framelpo&label=visitors&color=B79CEB&labelColor=E9DDFB&style=for-the-badge" />
 
-<img src="divider.svg" width="640" />
+![hello world](hello.svg)
 
-<img src="hello.svg" height="54" />
+🌸 เรียกว่า **เฟรม** ก็ได้ค้าบ<br/>
+🍓 มีปัญหาทุกวัน แต่เก่งขึ้นทุกวันเหมือนกัน<br/>
+☕ เชื้อเพลิง: กาแฟ + แพชชั่น
 
-<br/>
+![divider](divider.svg)
 
-<table align="center" border="0">
-<tr>
-<td align="center" valign="middle">
-
-🌸 &nbsp;เรียกว่า **เฟรม** ก็ได้คับ<br/>
-🐞 &nbsp;บัคมาหาทุกวัน แต่เก่งขึ้นทุกวันเหมือนกัน<br/>
-☕ &nbsp;เชื้อเพลิง: กาแฟ + แพ็ชชั่น
-
-</td>
-</tr>
-</table>
-
-<img src="divider.svg" width="640" />
-
-<img src="working.svg" height="54" />
-
-<br/>
-
-<table align="center" border="0">
-<tr>
-<td width="50%" valign="top" align="center">
+![working on](working.svg)
 
 ### 🚀 [Sorinpad Co.](https://sorinpad.org)
-<sub>ทำงานอยู่ที่นี่ 💜</sub>
-
-<a href="https://sorinpad.org"><img src="https://img.shields.io/badge/visit-sorinpad.org-A98BE0?style=flat-square&labelColor=E9DDFB" /></a>
-
-</td>
-<td width="50%" valign="top" align="center">
+ทำงานอยู่ที่นี่ 💜
 
 ### 🎮 [FelixCraft](https://felixcraft.sorinpad.org)
-<sub>Minecraft Roleplay Server ที่สร้างและดูแลเอง<br/>รวมคนที่รักการเล่นบทบาทสมมติไว้ในที่เดียว ✨</sub>
+Minecraft Roleplay Server ที่สร้างและดูแลเอง<br/>รวมคนรักการเล่นบทบาทสมมติไว้ในที่เดียว ✨
 
-<a href="https://felixcraft.sorinpad.org"><img src="https://img.shields.io/badge/visit-felixcraft.sorinpad.org-CDB4F6?style=flat-square&labelColor=E9DDFB" /></a>
+![divider](divider.svg)
 
-</td>
-</tr>
-</table>
+![my toolbox](stack.svg)
 
-<img src="divider.svg" width="640" />
+![HTML, CSS, JS, TS, React, Next.js, Vite, Tailwind, Node.js, Python, Git, Linux, VS Code, Figma](https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite,tailwind,nodejs,python,git,linux,vscode,figma&theme=light&perline=7)
 
-<img src="stack.svg" height="54" />
+![divider](divider.svg)
 
-<br/>
+![my stats](stats.svg)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite,tailwind,nodejs,python,git,linux,vscode,figma&theme=light" />
+![Frame121's GitHub contribution streak](https://streak-stats.demolab.com?user=Frame121&background=1C1929&border=635582&stroke=635582&ring=B79CEB&fire=D6B5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D6B5FF&sideLabels=B79CEB&dates=C9C3D9)
 
-<img src="divider.svg" width="640" />
+[ดูผลงานและ contributions บน GitHub ↗](https://github.com/Frame121)
 
-<img src="stats.svg" height="54" />
-
-<br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Framelpo&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B7BD4&icon_color=B79CEB&text_color=8a8a8a&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Framelpo&layout=compact&hide_border=true&bg_color=00000000&title_color=9B7BD4&text_color=8a8a8a" />
-
-<img src="https://streak-stats.demolab.com?user=Framelpo&hide_border=true&background=00000000&ring=B79CEB&fire=CDB4F6&currStreakLabel=9B7BD4&sideLabels=9B7BD4&currStreakNum=8a8a8a&sideNums=8a8a8a&dates=8a8a8a" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Framelpo&bg_color=00000000&color=9B7BD4&line=B79CEB&point=A98BE0&area=true&area_color=CDB4F6&hide_border=true" width="95%" />
-
-<img src="divider.svg" width="640" />
+![divider](divider.svg)
 
 <img src="findme.svg" height="54" />
 
